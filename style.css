@@ -628,6 +628,29 @@ main {
     transition: transform 0.7s cubic-bezier(0.2, 0.7, 0.2, 1), filter 0.5s ease;
 }
 
+.marco-foto--larga img {
+    aspect-ratio: auto;
+}
+
+.marco-credito {
+    padding: 7px 12px 8px;
+    font-size: 0.68rem;
+    letter-spacing: 0.02em;
+    color: rgba(255, 255, 255, 0.45);
+    background: #0b0b0b;
+}
+
+.marco-credito a {
+    color: inherit;
+    text-decoration: underline;
+    text-decoration-color: rgba(255, 255, 255, 0.25);
+    text-underline-offset: 2px;
+}
+
+.marco-credito a:hover {
+    color: rgba(255, 255, 255, 0.8);
+}
+
 .marco-foto:hover img {
     transform: scale(1.05);
     filter: none;
