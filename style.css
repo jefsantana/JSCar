@@ -241,7 +241,8 @@ main {
     margin: 0 auto;
 }
 
-.rotulo {
+.Sobre .rotulo,
+.section-video .rotulo {
     display: inline-flex;
     align-items: center;
     gap: 12px;
