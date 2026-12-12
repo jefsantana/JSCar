@@ -1,48 +1,112 @@
+<div align="center">
 
-🚗 JSCar | Porsche Experience
+# 🏎️ JSCar · Porsche Experience
 
-A **JSCar**, criada por **Jeferson Santana**, é um site dedicado aos apaixonados pelos **carros da Porsche**.
-Reúne informações, vídeos e curiosidades sobre os modelos da marca, com um visual moderno e navegação intuitiva.
+**Uma vitrine digital para quem é apaixonado pelos carros da Porsche.**
 
-🔗 **Acesse o site:** [https://jefsantana.github.io/JSCar/](https://jefsantana.github.io/JSCar/)
+[![Site no ar](https://img.shields.io/badge/site-no%20ar-b32222?style=for-the-badge&logo=githubpages&logoColor=white)](https://jefsantana.github.io/JSCar/)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Google Fonts](https://img.shields.io/badge/Google%20Fonts-4285F4?style=for-the-badge&logo=googlefonts&logoColor=white)
 
----
+<br>
 
-🏁 Sobre o Projeto
+<a href="https://jefsantana.github.io/JSCar/">
+  <img src="docs/preview.jpg" alt="Página inicial do JSCar com um Porsche 911 cinza ao fundo, o nome JSCar e o brasão da Porsche" width="100%">
+</a>
 
-Desenvolvido com **HTML** e **CSS**, o JSCar foi criado para praticar e aplicar os conhecimentos adquiridos durante os estudos no **DevClub**.
-O projeto busca refletir a elegância e o desempenho dos modelos Porsche em um ambiente digital leve e funcional.
+<sub>🔗 <b><a href="https://jefsantana.github.io/JSCar/">Acesse o site ao vivo</a></b></sub>
 
----
-
-📄 Estrutura do Site
-
-* **Home:** Apresenta a identidade visual da JSCar.
-* **Quem Somos:** Conta a história da marca e o propósito do projeto.
-* **Vídeos:** Mostra os modelos Porsche em ação.
-* **Agenda Online:** Espaço para agendar test drives e eventos.
-* **Contato:** Links diretos para WhatsApp e redes sociais.
+</div>
 
 ---
 
-💻 Tecnologias Utilizadas
+## 🏁 Sobre o projeto
 
-* **HTML5** – Estrutura do site
-* **CSS3** – Estilos e layout
-* **Google Fonts** – Tipografia moderna
-* **GitHub Pages** – Hospedagem do projeto
+O **JSCar**, criado por **Jeferson Santana**, reúne informações, vídeos e curiosidades sobre os modelos da Porsche em uma página única, escura e elegante, com navegação por seções.
 
----
+O projeto foi desenvolvido com **HTML** e **CSS puros** para praticar os conhecimentos dos estudos no **DevClub**, buscando traduzir para a web a elegância e o desempenho que marcam a Porsche.
 
-👨‍💻 Autor
+<div align="center">
+  <img src="docs/telas.jpg" alt="Três telas do JSCar: a seção Sobre com galeria de fotos, a seção de vídeos dos modelos e o formulário de agendamento de test drive" width="100%">
+</div>
 
-Desenvolvido por **[Jeferson Santana](https://www.linkedin.com/in/jeferson-santana-machado/)**
-📧 [jefersonsm.js@gmail.com](mailto:jefersonsm.js@gmail.com)
+## ✨ Funcionalidades
+
+| Seção | O que você encontra |
+| :-- | :-- |
+| 🏠 **Home** | Imagem de impacto em tela cheia, identidade JSCar e atalhos para as redes sociais |
+| 📖 **Quem Somos** | A história do projeto, galeria com efeito de zoom e um resumo da história da Porsche |
+| 🎬 **Vídeos** | Seis modelos em ação: 911 Turbo S, Taycan Turbo S, Macan GTS, 718 Boxster, Cayenne Turbo E-Hybrid e Panamera |
+| 📅 **Agenda Online** | Formulário de test drive com modelo, data, horário e contato, mais o mapa do Porsche Zentrum Stuttgart |
+| 💬 **Contato** | Botão flutuante de WhatsApp e rodapé com links |
+
+## 🛠️ Tecnologias
+
+- **HTML5** para a estrutura semântica das seções
+- **CSS3** com Flexbox, posicionamento, transições e media queries
+- **Google Fonts** (Michroma, Montserrat, Inconsolata e Roboto)
+- **Google Maps Embed** para o mapa da concessionária
+- **GitHub Pages** para a hospedagem
+
+## 🚀 Como rodar localmente
+
+```bash
+# 1. Clone o repositório
+git clone https://github.com/jefsantana/JSCar.git
+cd JSCar
+
+# 2. Abra o index.html no navegador
+#    ou, para um servidor local:
+npx serve .
+```
+
+> Não há etapa de build nem dependências: é só abrir e navegar.
+
+## 📁 Estrutura
+
+```
+JSCar/
+├── index.html   # Página única com todas as seções
+├── style.css    # Estilos, animações e responsividade
+├── assets/      # Imagens, ícones e vídeos dos modelos
+└── docs/        # Imagens usadas neste README
+```
+
+## 🗺️ Próximos passos
+
+- [ ] Melhorar a versão para celular (menu, formulário e mapa)
+- [ ] Fazer o formulário de test drive enviar de verdade (ex.: Formspree ou EmailJS)
+- [ ] Transformar os ícones de redes sociais e o WhatsApp em links
+- [ ] Otimizar imagens (WebP) e vídeos para o site carregar mais rápido
+- [ ] Criar a área de login
+
+## 👨‍💻 Autor
+
+<table>
+  <tr>
+    <td align="center">
+      <a href="https://github.com/jefsantana">
+        <img src="https://github.com/jefsantana.png" width="96" alt="Foto de Jeferson Santana"><br>
+        <b>Jeferson Santana</b>
+      </a>
+      <br>
+      <a href="https://www.linkedin.com/in/jeferson-santana-machado/">LinkedIn</a> ·
+      <a href="mailto:jefersonsm.js@gmail.com">E-mail</a>
+    </td>
+  </tr>
+</table>
+
 📞 (34) 99635-7570
 
 ---
 
-© 2025 **JSCar** • Todos os direitos reservados.
+<div align="center">
 
----
+<sub>Projeto de estudo, sem fins comerciais. Porsche, os nomes dos modelos, o brasão e as imagens e vídeos oficiais pertencem à Porsche AG.</sub>
 
+<br>
+
+<sub>© 2025 <b>JSCar</b> · Feito com 🖤 por Jeferson Santana</sub>
+
+</div>
