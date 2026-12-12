@@ -775,10 +775,14 @@ main {
 .services {
     margin-top: 200px;
     padding: clamp(56px, 8vw, 110px) clamp(16px, 4vw, 50px);
-    background:
-        radial-gradient(circle at 90% 10%, rgba(179, 34, 34, 0.18), transparent 45%),
-        #050505;
+    /* Fundo transparente: a foto do 911 aparece atrás de toda a seção */
+    background: linear-gradient(180deg, rgba(0, 0, 0, 0.15) 0%, rgba(0, 0, 0, 0.4) 100%);
     color: rgb(223, 223, 223);
+}
+
+.services h2,
+.services-content > p:not(.rotulo) {
+    text-shadow: 0 2px 14px rgba(0, 0, 0, 0.8);
 }
 
 .services-content,
@@ -811,7 +815,7 @@ main {
     margin-top: 14px;
     font-family: 'Montserrat', sans-serif;
     line-height: 1.75;
-    color: rgb(185, 185, 185);
+    color: rgb(215, 215, 215);
 }
 
 .agenda-grade {
@@ -825,8 +829,10 @@ main {
 .agendamento-formulario {
     padding: clamp(20px, 3.5vw, 40px);
     border-radius: 18px;
-    background: linear-gradient(160deg, rgba(255, 255, 255, 0.06), rgba(255, 255, 255, 0.02));
-    border: 1px solid rgba(255, 255, 255, 0.1);
+    background: linear-gradient(160deg, rgba(20, 20, 20, 0.72), rgba(8, 8, 8, 0.62));
+    -webkit-backdrop-filter: blur(12px);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.12);
     box-shadow: 0 30px 80px rgba(0, 0, 0, 0.5);
 }
 
@@ -944,8 +950,10 @@ main {
     align-items: flex-start;
     padding: 18px 20px;
     border-radius: 14px;
-    background: rgba(255, 255, 255, 0.04);
-    border: 1px solid rgba(255, 255, 255, 0.08);
+    background: rgba(10, 10, 10, 0.6);
+    -webkit-backdrop-filter: blur(10px);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
 }
 
 .agenda-passos span {
