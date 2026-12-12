@@ -73,7 +73,7 @@ main {
     display: flex;
     align-items: center;
     justify-content: center;
-    min-height: 45px;
+    min-height: 56px;
     border-bottom: 1px solid rgba(255, 255, 255, 0.1);
     padding: 0 10px;
 }
@@ -84,7 +84,7 @@ main {
     flex-wrap: wrap;
     justify-content: center;
     align-items: center;
-    gap: clamp(0.25rem, 2vw, 2rem);
+    gap: clamp(0.5rem, 3vw, 3.5rem);
 }
 
 .nav-list li a {
@@ -92,8 +92,9 @@ main {
     text-decoration: none;
     color: white;
     font-family: 'Inconsolata', monospace;
-    font-size: clamp(12px, 1vw, 15px);
-    padding: 0.8rem 1rem;
+    font-size: clamp(13px, 1.1vw, 16px);
+    letter-spacing: 0.14em;
+    padding: 1rem 1.6rem;
 }
 
 .nav-list li a:hover,
@@ -110,8 +111,8 @@ main {
     background-color: rgb(179, 34, 34);
     border-radius: 999px;
     text-align: center;
-    padding-left: 1.3rem;
-    padding-right: 1.3rem;
+    padding-left: 1.8rem;
+    padding-right: 1.8rem;
 }
 
 .nav-list .nav-cta a:hover,
@@ -304,17 +305,40 @@ main {
 .icones img,
 .footer-icones img {
     display: block;
-    width: 20px;
+    width: 24px;
     height: auto;
-    filter: grayscale(1) brightness(1.5);
-    transition: filter 0.3s;
+    border-radius: 6px;
 }
 
-.icones a:hover img,
-.icones a:focus-visible img,
-.footer-icones a:hover img,
-.footer-icones a:focus-visible img {
-    filter: none;
+/* Cada rede ganha a sua cor ao passar o mouse */
+.icones a[href*="instagram"]:hover,
+.footer-icones a[href*="instagram"]:hover {
+    border-color: #e1306c;
+    background: rgba(225, 48, 108, 0.18);
+}
+
+.icones a[href*="facebook"]:hover,
+.footer-icones a[href*="facebook"]:hover {
+    border-color: #1877f2;
+    background: rgba(24, 119, 242, 0.18);
+}
+
+.icones a[href*="x.com"]:hover,
+.footer-icones a[href*="x.com"]:hover {
+    border-color: #50abf1;
+    background: rgba(80, 171, 241, 0.18);
+}
+
+.icones a[href*="youtube"]:hover,
+.footer-icones a[href*="youtube"]:hover {
+    border-color: #ff0000;
+    background: rgba(255, 0, 0, 0.16);
+}
+
+.icones a[href*="linkedin"]:hover,
+.footer-icones a[href*="linkedin"]:hover {
+    border-color: #0a66c2;
+    background: rgba(10, 102, 194, 0.2);
 }
 
 .whatsap {
