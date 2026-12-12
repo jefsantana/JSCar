@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🏎️ JSCar · Porsche Experience
+# <img src="assets/brasao-porsche.webp" alt="Brasão da Porsche" height="56" align="center"> JSCar · Porsche Experience
 
 **Uma vitrine digital para quem é apaixonado pelos carros da Porsche.**
 
@@ -40,7 +40,7 @@ O projeto foi desenvolvido com **HTML**, **CSS** e **JavaScript puros**, sem fra
 | 📖 **Quem Somos** | A história do projeto, galeria que abre as fotos ampliadas e um resumo da história da Porsche |
 | 🎬 **Vídeos** | Seis modelos em ação: 911 Turbo S, Taycan Turbo S, Macan GTS, 718 Boxster, Cayenne Turbo E-Hybrid e Panamera |
 | 📅 **Agenda Online** | Formulário de test drive que monta o pedido e envia pelo WhatsApp, mais o mapa do Porsche Zentrum Stuttgart |
-| 💬 **Contato** | Botão flutuante de WhatsApp e rodapé com links |
+| 💬 **Contato** | Botão flutuante de WhatsApp e rodapé com navegação, contato e redes sociais |
 
 ### Detalhes da experiência
 
