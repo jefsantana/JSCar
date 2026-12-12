@@ -26,7 +26,12 @@
 <body>
     <header class="header">
         <nav class="nav" aria-label="Menu principal">
-            <ul class="nav-list">
+            <a class="nav-marca" href="#home">JSCar</a>
+            <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu"
+                aria-label="Abrir menu">
+                <span></span><span></span><span></span>
+            </button>
+            <ul class="nav-list" id="menu">
                 <li><a href="#home">HOME</a></li>
                 <li><a href="#QuemSomos">QUEM SOMOS</a></li>
                 <li><a href="#Videos">VÍDEOS</a></li>
@@ -63,7 +68,7 @@
         </a>
     </main>
 
-    <section class="Sobre" id="QuemSomos">
+    <section class="Sobre" id="QuemSomos" data-revelar>
         <div class="Sobre-content">
             <h2>Sobre a JSCar</h2>
             <p>A JSCar, idealizada por Jeferson Santana, nasceu do amor pelos carros da Porsche e da vontade de reunir,
@@ -106,7 +111,7 @@
         </div>
     </section>
 
-    <section class="section-video" id="Videos">
+    <section class="section-video" id="Videos" data-revelar>
         <h2 class="titulo-videos">APERTE O CINTO E SINTA A EMOÇÃO</h2>
 
         <div class="video-card">
@@ -141,7 +146,7 @@
         </div>
     </section>
 
-    <section class="services" id="AgendaOnline">
+    <section class="services" id="AgendaOnline" data-revelar>
         <div class="services-content">
             <h2>Agendamento Online</h2>
             <p>Agende um test drive, participe de eventos exclusivos e fique por dentro dos próximos lançamentos da
@@ -223,10 +228,22 @@
                 aria-label="LinkedIn de Jeferson Santana">
                 <img src="./assets/icone-linkedin.png" alt="" width="96" height="96" loading="lazy"></a>
         </div>
-        <p>© 2025 JSCar • Desenvolvido por <a href="https://www.linkedin.com/in/jeferson-santana-machado/"
+        <p>© <span id="ano">2025</span> JSCar • Desenvolvido por <a href="https://www.linkedin.com/in/jeferson-santana-machado/"
                 target="_blank" rel="noopener">Jeferson Santana</a></p>
         <p>Contato: <a href="https://wa.me/5534996357570" target="_blank" rel="noopener">(34) 99635-7570</a></p>
     </footer>
+
+    <button class="voltar-topo" type="button" aria-label="Voltar ao topo">↑</button>
+
+    <dialog class="lightbox" aria-label="Foto ampliada">
+        <button class="lightbox-fechar" type="button" aria-label="Fechar">×</button>
+        <button class="lightbox-anterior" type="button" aria-label="Foto anterior">‹</button>
+        <figure>
+            <img src="" alt="">
+            <figcaption></figcaption>
+        </figure>
+        <button class="lightbox-proxima" type="button" aria-label="Próxima foto">›</button>
+    </dialog>
 
     <script src="./script.js" defer></script>
 </body>
