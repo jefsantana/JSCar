@@ -97,6 +97,19 @@ JSCar/
 - [ ] Criar a área de login
 - [ ] Receber os agendamentos também por e-mail
 
+## 📸 Créditos das imagens
+
+As fotos da linha do tempo da História vêm do [Wikimedia Commons](https://commons.wikimedia.org/) e têm licença livre. Elas foram recortadas e comprimidas para o site; os créditos também aparecem embaixo de cada foto.
+
+| Marco | Foto | Autor | Licença |
+| --- | --- | --- | --- |
+| 1948 | [Porsche 356 Nr. 1 Roadster](https://commons.wikimedia.org/wiki/File:Porsche_356_Nr._1_Roadster_1948.jpg) | leduardo | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) |
+| 1964 | [Porsche 911 de 1964](https://commons.wikimedia.org/wiki/File:1964_Porsche_911_-_yellow_-_fvl.jpg) | Pat Durkin | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/) |
+| 2002 | [Porsche Cayenne S](https://commons.wikimedia.org/wiki/File:2003-2006_Porsche_Cayenne_(9PA)_S_wagon_01.jpg) | OSX | Domínio público |
+| 2014 | [Porsche Macan Turbo](https://commons.wikimedia.org/wiki/File:Porsche_Macan_turbo_-_Mondial_de_l%27Automobile_de_Paris_2014_-_003.jpg) | Thesupermat | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) |
+| 2019 | [Porsche Taycan Turbo S](https://commons.wikimedia.org/wiki/File:Porsche_Taycan_at_IAA_2019_IMG_0737.jpg) | Alexander Migl | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| Hoje | [Entrada do Porsche Museum](https://commons.wikimedia.org/wiki/File:Porsche-Museum_Main_Entrance.JPG) | RudolfSimon | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) |
+
 ## 👨‍💻 Autor
 
 <table>
