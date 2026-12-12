@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🏎️ JSCar · Porsche Experience
+# <img src="assets/brasao-porsche.webp" alt="Brasão da Porsche" height="56" align="center"> JSCar · Porsche Experience
 
 **Uma vitrine digital para quem é apaixonado pelos carros da Porsche.**
 
