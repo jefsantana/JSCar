@@ -115,14 +115,34 @@ const observadorRevelar = new IntersectionObserver((entradas, observador) => {
 
 document.querySelectorAll('[data-revelar]').forEach((secao) => observadorRevelar.observe(secao));
 
-// ---------- Só um vídeo toca por vez ----------
-const videos = document.querySelectorAll('video');
+// ---------- Vídeos: escolher o modelo do vídeo em destaque ----------
+const videoDestaque = document.getElementById('videoDestaque');
+const opcoesVideo = [...document.querySelectorAll('.opcao-video')];
 
-videos.forEach((video) => {
-    video.addEventListener('play', () => {
-        videos.forEach((outro) => {
-            if (outro !== video) outro.pause();
+opcoesVideo.forEach((opcao, indice) => {
+    opcao.addEventListener('click', () => {
+        if (opcao.classList.contains('ativo')) {
+            videoDestaque.play().catch(() => {});
+            return;
+        }
+
+        opcoesVideo.forEach((outra) => {
+            const ativa = outra === opcao;
+            outra.classList.toggle('ativo', ativa);
+            outra.setAttribute('aria-pressed', String(ativa));
         });
+
+        const { video, poster, titulo, descricao } = opcao.dataset;
+        videoDestaque.pause();
+        videoDestaque.poster = poster;
+        videoDestaque.src = video;
+        videoDestaque.setAttribute('aria-label', `Vídeo do ${titulo}`);
+        document.getElementById('videoTitulo').textContent = titulo;
+        document.getElementById('videoDescricao').textContent = descricao;
+        document.getElementById('videoNumero').textContent = String(indice + 1).padStart(2, '0');
+
+        videoDestaque.play().catch(() => {});
+        videoDestaque.scrollIntoView({ block: 'nearest' });
     });
 });
 
