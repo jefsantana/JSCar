@@ -16,6 +16,8 @@
   <img src="docs/preview.webp" alt="Página inicial do JSCar com um Porsche 911 cinza ao fundo, o nome JSCar e o brasão da Porsche" width="100%">
 </a>
 
+<br>
+
 [![Acesse o site ao vivo](https://img.shields.io/badge/Acesse%20o%20site%20ao%20vivo-b32222?style=for-the-badge)](https://jefsantana.github.io/JSCar/)
 
 </div>
