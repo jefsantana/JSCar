@@ -774,7 +774,8 @@ main {
 
 .services {
     margin-top: 0;
-    padding: clamp(120px, 14vw, 220px) clamp(16px, 4vw, 50px) clamp(56px, 8vw, 110px);
+    /* Mesmo espaço em cima e embaixo: o topo da Agenda fica igual ao espaço até o rodapé */
+    padding: clamp(56px, 8vw, 110px) clamp(16px, 4vw, 50px);
     /* Fundo transparente e contínuo: a foto do 911 aparece atrás de toda a seção,
        sem faixa nem linha separando o topo do resto */
     background: linear-gradient(180deg, rgba(0, 0, 0, 0) 0%, rgba(0, 0, 0, 0) 20%, rgba(0, 0, 0, 0.4) 100%);
@@ -1387,10 +1388,6 @@ video:focus-visible {
 
     .section-video {
         margin-top: 100px;
-    }
-
-    .services {
-        padding-top: 100px;
     }
 
     .sobre-topo,
