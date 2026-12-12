@@ -1,5 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=Inconsolata:wght@200..900&family=Michroma&family=Montserrat:ital@0;1&family=Oswald:wght@200..700&display=swap');
+/* As fontes (Inconsolata, Michroma e Montserrat) são carregadas no <head> do index.html */
 
 * {
     margin: 0;
@@ -7,15 +6,34 @@
     box-sizing: border-box;
 }
 
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    overflow-x: hidden;
+}
+
+img,
+video,
+iframe {
+    max-width: 100%;
+}
+
+/* ---------- Menu ---------- */
+
 .header {
     background-color: rgb(0, 0, 0);
+    position: sticky;
+    top: 0;
+    z-index: 10;
 }
 
 .nav {
     display: flex;
     align-items: center;
     justify-content: center;
-    height: 45px;
+    min-height: 45px;
     border-bottom: 1px solid rgba(255, 255, 255, 0.1);
     padding: 0 10px;
 }
@@ -23,31 +41,39 @@
 .nav-list {
     list-style: none;
     display: flex;
-    gap: 2rem; 
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: clamp(0.25rem, 2vw, 2rem);
 }
 
-
-
-
 .nav-list li a {
+    display: inline-block;
     text-decoration: none;
     color: white;
     font-family: 'Inconsolata', monospace;
-    font-size: 1vw; 
-    padding: 1rem; /
+    font-size: clamp(12px, 1vw, 15px);
+    padding: 0.8rem 1rem;
 }
 
-.nav-list li a:hover {
+.nav-list li a:hover,
+.nav-list li a:focus-visible {
     color: gray;
 }
 
 .login a {
     background-color: rgb(179, 34, 34);
-    padding: 0.5rem 1rem; 
     border-radius: 5px;
-    font-family: 'Inconsolata', monospace;
     text-align: center;
 }
+
+.login a:hover,
+.login a:focus-visible {
+    color: white;
+    background-color: rgb(150, 28, 28);
+}
+
+/* ---------- Início ---------- */
 
 main {
     align-items: center;
@@ -58,6 +84,7 @@ main {
     position: relative;
     width: 100%;
     height: 100vh;
+    height: 100svh;
     overflow: hidden;
 }
 
@@ -77,7 +104,7 @@ main {
     top: 20%;
     left: 50%;
     transform: translate(-50%, -50%);
-    font-size: 80px; 
+    font-size: clamp(44px, 7vw, 96px);
     font-family: 'Michroma', sans-serif;
     font-weight: 700;
     color: rgb(253, 253, 253);
@@ -87,21 +114,22 @@ main {
 
 .logo-porsche {
     position: absolute;
-    top: 45vh;
+    top: 45%;
     left: 50%;
     transform: translate(-50%, -50%);
-    width: 20vw;
+    width: clamp(80px, 9vw, 130px);
     height: auto;
-    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+    filter: drop-shadow(2px 2px 4px rgba(0, 0, 0, 0.7));
     z-index: 1;
 }
 
 .slogan {
     position: absolute;
-    top: 65vh;
+    top: 68%;
     left: 50%;
     transform: translate(-50%, -50%);
-    font-size: 2vw; 
+    width: 90%;
+    font-size: clamp(14px, 2vw, 28px);
     font-weight: 400;
     color: rgb(255, 255, 255);
     text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
@@ -115,18 +143,22 @@ main {
     left: 50%;
     transform: translateX(-50%);
     display: flex;
-    gap: 50px;
+    gap: clamp(18px, 3vw, 50px);
     z-index: 1;
 }
 
-.icones img {
-    width: 2vw;
-    height: 2vw;
-    cursor: pointer;
-    transition: transform 0.5s;    
+.icones img,
+.footer-icones img {
+    display: block;
+    width: clamp(26px, 2vw, 34px);
+    height: auto;
+    transition: transform 0.3s;
 }
 
-.icones img:hover {
+.icones a:hover img,
+.icones a:focus-visible img,
+.footer-icones a:hover img,
+.footer-icones a:focus-visible img {
     transform: scale(1.1);
 }
 
@@ -134,116 +166,145 @@ main {
     position: fixed;
     bottom: 20px;
     right: 20px;
-    z-index: 1;
-    
+    z-index: 20;
 }
 
 .whatsap img {
-    width: 3vw;
-    height: 3vw;
-    cursor: pointer;
+    display: block;
+    width: clamp(44px, 3vw, 56px);
+    height: auto;
     transition: transform 0.3s;
 }
 
-.whatsap img:hover {
+.whatsap:hover img,
+.whatsap:focus-visible img {
     transform: scale(1.1);
 }
 
+/* ---------- Sobre ---------- */
+
 .Sobre {
-    padding: 2rem; 
+    padding: 2rem;
     text-align: center;
     background-color: #020202;
     color: rgb(223, 223, 223);
 }
 
-.Sobre h1 {
-    font-size: 2rem; 
-    margin-bottom: 1rem; 
+.Sobre h2 {
+    font-size: clamp(1.4rem, 3vw, 2rem);
+    margin-bottom: 1rem;
     font-family: 'Michroma', sans-serif;
 }
 
 .Sobre p {
-    font-size: 1rem; 
+    font-size: 1rem;
     line-height: 1.6;
     font-family: 'Montserrat', sans-serif;
-    margin-bottom: 1.5rem; 
-    text-align: center;
+    margin-bottom: 1.5rem;
     text-align: justify;
+}
+
+.galeria {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 2rem;
+    max-width: 1300px;
+    margin: 2rem auto 0;
+}
+
+.galeria img,
+.foto-historia {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 10px;
+    cursor: pointer;
 }
 
 .titulo-historia {
     margin-top: 100px;
 }
 
-.Sobre img {
-    margin-top: 50px;
-    margin: 1rem;
-    width: 300px;
-    height: auto;
-    border-radius: 10px;
-    position: relative;
-    cursor: pointer;
-    animation: alternate-reverse 1s infinite;
+.foto-historia {
+    width: min(300px, 100%);
+    aspect-ratio: auto;
+    margin: 1rem auto 2rem;
+    display: block;
 }
 
 .hover-pulse {
-    width: 100px;
-    height: auto;
     transition: transform 0.3s ease;
+    animation: pulse-suave 2s ease-in-out infinite alternate;
 }
 
 .hover-pulse:hover {
+    animation-play-state: paused;
     transform: scale(1.1);
 }
 
+@keyframes pulse-suave {
+    from {
+        transform: scale(1);
+    }
+
+    to {
+        transform: scale(1.03);
+    }
+}
+
+/* ---------- Vídeos ---------- */
+
 .section-video {
     margin-top: 200px;
-    display: flex; 
-    flex-wrap: wrap; 
-    justify-content: space-around; 
-    padding: 50px; 
-    background-color: #0a0a0a; 
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    padding: 50px clamp(16px, 4vw, 50px);
+    background-color: #0a0a0a;
 }
 
 .titulo-videos {
+    grid-column: 1 / -1;
     text-align: center;
     color: rgb(223, 223, 223);
-    width: 100%;
     font-family: 'Michroma', sans-serif;
     letter-spacing: 2px;
-    margin-bottom: 40px;
-    font-size: 2vh; 
+    margin-bottom: 10px;
+    font-size: clamp(14px, 1.6vw, 20px);
 }
 
-.porshe911-a, .Taycan, .Macan, .Boxster, .Cayenne, .Panamera {
-    width: 30%; 
-    margin: 10px; 
+.video-card {
     background-color: #0a0606;
     color: rgb(203, 209, 214);
-    border-radius: 8px; 
+    border-radius: 8px;
     overflow: hidden;
-    box-shadow: 0 4px 8px rgba(255, 255, 255, 0.8); 
-    
+    box-shadow: 0 4px 8px rgba(255, 255, 255, 0.8);
+}
+
+.video-card h3 {
+    font-family: 'Michroma', sans-serif;
+    font-size: 15px;
+    font-weight: 400;
+    text-align: center;
+    margin: 10px;
+}
+
+video {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    background: #000;
+    cursor: pointer;
+    transition: transform 0.3s ease;
 }
 
 video:hover {
     transform: scale(1.05);
-    transition: transform 0.3s ease;
 }
 
-
-.section-video h2 {
-    font-family: 'Michroma', sans-serif;
-    font-size: 15px; 
-    text-align: center;
-    margin: 10px 0 10px 0;
-}
-
-video {
-    width: 100%; 
-    height: auto;
-    cursor: pointer; 
-}
+/* ---------- Agenda Online ---------- */
 
 .services {
     padding: 15px;
@@ -251,38 +312,39 @@ video {
     color: white;
 }
 
-.services h1 {
-    font-size: 20px; 
+.services h2 {
+    font-size: 20px;
     margin-bottom: 20px;
     font-family: 'Michroma', sans-serif;
     margin-top: 30px;
 }
 
 .services p {
-    font-size: 15px; 
+    font-size: 15px;
     line-height: 1.6;
     font-family: 'Montserrat', sans-serif;
 }
 
 .agendamento-formulario {
-    padding: 30px;
+    padding: clamp(18px, 4vw, 30px);
     text-align: center;
     border: 1px solid #ccc;
     margin: 50px auto;
-    width: 50%; 
-    max-width: 700px; 
+    width: min(700px, 92%);
     color: white;
     display: flex;
     flex-direction: column;
     align-items: center;
     border-radius: 10px;
+    background-color: rgba(0, 0, 0, 0.35);
 }
 
-.agendamento-formulario h1 {
+.agendamento-formulario h3 {
     font-size: 20px;
-    margin-bottom: 50px;
+    margin-bottom: 40px;
     color: rgb(255, 255, 255);
     font-family: 'Michroma', sans-serif;
+    font-weight: 400;
 }
 
 .agendamento-formulario form {
@@ -303,11 +365,11 @@ video {
     display: flex;
     flex-direction: column;
     flex: 1;
-    min-width: 100px;
+    min-width: 0;
 }
 
 .agendamento-formulario label {
-    font-size: 13px; 
+    font-size: 13px;
     margin-bottom: 8px;
     font-family: 'Montserrat', sans-serif;
     text-align: left;
@@ -317,7 +379,7 @@ video {
 .agendamento-formulario input,
 .agendamento-formulario textarea {
     padding: 10px;
-    font-size: 13px; 
+    font-size: 14px;
     border: 1px solid #ccc;
     border-radius: 5px;
     font-family: 'Montserrat', sans-serif;
@@ -331,7 +393,7 @@ video {
 
 .agendamento-formulario button {
     padding: 12px 20px;
-    font-size: 15px; 
+    font-size: 15px;
     background-color: rgb(179, 34, 34);
     color: white;
     border: none;
@@ -342,87 +404,116 @@ video {
     transition: background-color 0.3s ease;
 }
 
-.agendamento-formulario button:hover {
+.agendamento-formulario button:hover,
+.agendamento-formulario button:focus-visible {
     background-color: rgb(150, 28, 28);
 }
 
-.maps {
-    margin: 10px auto 40px auto;
-    width: 10%; 
-    max-width: 400px; 
-    color: white;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
+.form-aviso {
+    min-height: 1.2em;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 14px;
 }
 
-footer {
+.maps {
+    margin: 10px auto 40px;
+    width: min(600px, 92%);
+}
+
+.maps iframe {
+    display: block;
+    width: 100%;
+    height: 400px;
+    border-radius: 10px;
+    border: 5px solid #ffffff;
+}
+
+/* ---------- Rodapé ---------- */
+
+.footer {
     background-color: rgb(0, 0, 0);
     border-top: 1px solid rgb(196, 72, 72);
     text-align: center;
-    padding: 20px 0;
-    position: relative;
-    bottom: 0;
+    padding: 20px 16px;
     width: 100%;
 }
 
-.footer img {
-    align-items: center;
-    width: 30px;
-    margin: 10px;
-    cursor: pointer;
+.footer-icones {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
 }
 
 .footer p {
     margin-top: 20px;
-    font-size: 10px; 
+    font-size: 10px;
     font-family: 'Michroma', sans-serif;
     color: rgb(243, 240, 240);
 }
 
 .footer a {
-    color: rgb(71, 109, 179);
+    color: rgb(120, 150, 210);
     text-decoration: none;
 }
 
-.footer a:hover {
+.footer a:hover,
+.footer a:focus-visible {
     text-decoration: underline;
 }
 
+/* ---------- Acessibilidade ---------- */
 
+a:focus-visible,
+button:focus-visible,
+video:focus-visible {
+    outline: 2px solid rgb(179, 34, 34);
+    outline-offset: 3px;
+}
 
-
-
-
-
-@media (max-width: 768px) {
-    .agendamento-formulario {
-        width: 5%;
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
     }
 
+    .hover-pulse {
+        animation: none;
+    }
+}
+
+/* ---------- Celular e tablet ---------- */
+
+@media (max-width: 768px) {
     .form-row {
         flex-direction: column;
+    }
+
+    .section-video {
+        margin-top: 100px;
+    }
+
+    .maps iframe {
+        height: 300px;
     }
 }
 
 @media (max-width: 600px) {
-    .icones {
-        flex-direction: column;
-        gap: 20px;
+    .nav-list li a {
+        padding: 0.6rem 0.5rem;
     }
 
-    .icones img {
-        width: 30px;
-        height: 30px;
+    .Sobre {
+        padding: 1.5rem 1rem;
     }
 
-
-
-@keyframes alternate-reverse {
-    0% {
-        transform: scale(1);
+    .galeria {
+        gap: 1rem;
     }
-    100% {
-        transform: scale(1.05);
+
+    .titulo-historia {
+        margin-top: 60px;
+    }
+
+    video:hover {
+        transform: none;
     }
 }
