@@ -610,7 +610,7 @@ main {
 
 .section-video {
     margin-top: 200px;
-    padding: clamp(56px, 8vw, 110px) clamp(16px, 4vw, 50px);
+    padding: clamp(56px, 8vw, 110px) clamp(16px, 4vw, 50px) clamp(36px, 4vw, 56px);
     background:
         radial-gradient(circle at 15% 100%, rgba(179, 34, 34, 0.2), transparent 45%),
         #050505;
@@ -773,10 +773,11 @@ main {
 /* ---------- Agenda Online ---------- */
 
 .services {
-    margin-top: 200px;
-    padding: clamp(56px, 8vw, 110px) clamp(16px, 4vw, 50px);
-    /* Fundo transparente: a foto do 911 aparece atrás de toda a seção */
-    background: linear-gradient(180deg, rgba(0, 0, 0, 0.15) 0%, rgba(0, 0, 0, 0.4) 100%);
+    margin-top: 0;
+    padding: clamp(120px, 14vw, 220px) clamp(16px, 4vw, 50px) clamp(56px, 8vw, 110px);
+    /* Fundo transparente e contínuo: a foto do 911 aparece atrás de toda a seção,
+       sem faixa nem linha separando o topo do resto */
+    background: linear-gradient(180deg, rgba(0, 0, 0, 0) 0%, rgba(0, 0, 0, 0) 20%, rgba(0, 0, 0, 0.4) 100%);
     color: rgb(223, 223, 223);
 }
 
@@ -1384,9 +1385,12 @@ video:focus-visible {
         flex-direction: column;
     }
 
-    .section-video,
-    .services {
+    .section-video {
         margin-top: 100px;
+    }
+
+    .services {
+        padding-top: 100px;
     }
 
     .sobre-topo,
