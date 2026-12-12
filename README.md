@@ -7,6 +7,7 @@
 [![Site no ar](https://img.shields.io/badge/site-no%20ar-b32222?style=for-the-badge&logo=githubpages&logoColor=white)](https://jefsantana.github.io/JSCar/)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![Google Fonts](https://img.shields.io/badge/Google%20Fonts-4285F4?style=for-the-badge&logo=googlefonts&logoColor=white)
 
 <br>
@@ -25,7 +26,7 @@
 
 O **JSCar**, criado por **Jeferson Santana**, reúne informações, vídeos e curiosidades sobre os modelos da Porsche em uma página única, escura e elegante, com navegação por seções.
 
-O projeto foi desenvolvido com **HTML** e **CSS puros** para praticar os conhecimentos dos estudos no **DevClub**, buscando traduzir para a web a elegância e o desempenho que marcam a Porsche.
+O projeto foi desenvolvido com **HTML**, **CSS** e **JavaScript puros**, sem frameworks, para praticar os conhecimentos dos estudos no **DevClub**, buscando traduzir para a web a elegância e o desempenho que marcam a Porsche.
 
 <div align="center">
   <img src="docs/telas.jpg" alt="Três telas do JSCar: a seção Sobre com galeria de fotos, a seção de vídeos dos modelos e o formulário de agendamento de test drive" width="100%">
@@ -35,16 +36,26 @@ O projeto foi desenvolvido com **HTML** e **CSS puros** para praticar os conheci
 
 | Seção | O que você encontra |
 | :-- | :-- |
-| 🏠 **Home** | Imagem de impacto em tela cheia, identidade JSCar e atalhos para as redes sociais |
-| 📖 **Quem Somos** | A história do projeto, galeria com efeito de zoom e um resumo da história da Porsche |
+| 🏠 **Home** | Imagem de impacto em tela cheia, identidade JSCar e links para as redes sociais |
+| 📖 **Quem Somos** | A história do projeto, galeria que abre as fotos ampliadas e um resumo da história da Porsche |
 | 🎬 **Vídeos** | Seis modelos em ação: 911 Turbo S, Taycan Turbo S, Macan GTS, 718 Boxster, Cayenne Turbo E-Hybrid e Panamera |
-| 📅 **Agenda Online** | Formulário de test drive com modelo, data, horário e contato, mais o mapa do Porsche Zentrum Stuttgart |
+| 📅 **Agenda Online** | Formulário de test drive que monta o pedido e envia pelo WhatsApp, mais o mapa do Porsche Zentrum Stuttgart |
 | 💬 **Contato** | Botão flutuante de WhatsApp e rodapé com links |
+
+### Detalhes da experiência
+
+- 📱 **Responsivo:** menu com botão no celular e layout que se ajusta a qualquer tela
+- 🧭 **Navegação:** o menu destaca a seção que está na tela e fica sólido ao rolar
+- 🖼️ **Galeria:** fotos ampliadas com setas, teclado e legenda
+- ✨ **Animações:** seções surgem ao rolar, respeitando quem prefere menos movimento
+- ⚡ **Leve:** imagens em WebP e vídeos que só carregam quando você aperta o play
+- ♿ **Acessível:** textos alternativos nas fotos, foco visível e rótulos nos botões
 
 ## 🛠️ Tecnologias
 
 - **HTML5** para a estrutura semântica das seções
-- **CSS3** com Flexbox, posicionamento, transições e media queries
+- **CSS3** com Grid, Flexbox, `clamp()`, transições e media queries
+- **JavaScript** puro para o menu, a galeria, as animações e o formulário
 - **Google Fonts** (Michroma, Montserrat, Inconsolata e Roboto)
 - **Google Maps Embed** para o mapa da concessionária
 - **GitHub Pages** para a hospedagem
@@ -69,17 +80,20 @@ npx serve .
 JSCar/
 ├── index.html   # Página única com todas as seções
 ├── style.css    # Estilos, animações e responsividade
-├── assets/      # Imagens, ícones e vídeos dos modelos
+├── script.js    # Menu, galeria, animações e envio do formulário
+├── assets/      # Imagens (WebP), ícones e vídeos dos modelos
 └── docs/        # Imagens usadas neste README
 ```
 
 ## 🗺️ Próximos passos
 
-- [ ] Melhorar a versão para celular (menu, formulário e mapa)
-- [ ] Fazer o formulário de test drive enviar de verdade (ex.: Formspree ou EmailJS)
-- [ ] Transformar os ícones de redes sociais e o WhatsApp em links
-- [ ] Otimizar imagens (WebP) e vídeos para o site carregar mais rápido
+- [x] Versão para celular (menu, formulário e mapa)
+- [x] Formulário de test drive enviando pelo WhatsApp
+- [x] Ícones de redes sociais e WhatsApp como links
+- [x] Imagens em WebP e vídeos otimizados
+- [x] Galeria com fotos ampliadas e animações ao rolar
 - [ ] Criar a área de login
+- [ ] Receber os agendamentos também por e-mail
 
 ## 👨‍💻 Autor
 
