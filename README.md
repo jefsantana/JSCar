@@ -13,7 +13,7 @@
 <br>
 
 <a href="https://jefsantana.github.io/JSCar/">
-  <img src="docs/preview.webp" alt="Página inicial do JSCar com um Porsche 911 cinza ao fundo, o nome JSCar e o brasão da Porsche" width="100%">
+  <img src="docs/preview.webp" alt="Página inicial do JSCar no computador e no celular: Porsche 911 cinza ao fundo, brasão da Porsche, o nome JSCar e os botões Agendar test drive e Ver vídeos" width="100%">
 </a>
 
 <br>
@@ -30,36 +30,72 @@ O **JSCar**, criado por **Jeferson Santana**, reúne informações, vídeos e cu
 
 O projeto foi desenvolvido com **HTML**, **CSS** e **JavaScript puros**, sem frameworks, para praticar os conhecimentos dos estudos no **DevClub**, buscando traduzir para a web a elegância e o desempenho que marcam a Porsche.
 
-<div align="center">
-  <img src="docs/telas.webp" alt="Três telas do JSCar: a seção Sobre com galeria de fotos, a seção de vídeos dos modelos e o formulário de agendamento de test drive" width="100%">
-</div>
+## 🖼️ Conheça as seções
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="docs/secoes/quem.webp" alt="Seção Quem Somos com o texto Sobre a JSCar e os números 90+ anos de história, 1964 ano em que nasceu o 911 e 6 modelos em vídeo">
+      <p align="center"><b>Quem Somos</b><br><sub>A história do projeto e os números da Porsche</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="docs/secoes/galeria.webp" alt="Galeria em mosaico com fotos de vários Porsche 911">
+      <p align="center"><b>Galeria</b><br><sub>Mosaico de fotos que abrem ampliadas</sub></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="docs/secoes/historia.webp" alt="Linha do tempo A História da Porsche com os marcos de 1948 e 1964 ilustrados por fotos">
+      <p align="center"><b>A História da Porsche</b><br><sub>Linha do tempo de 1931 até hoje, com fotos</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="docs/secoes/videos.webp" alt="Seção de vídeos com o player do 911 Turbo S e as miniaturas dos seis modelos para escolher">
+      <p align="center"><b>Vídeos</b><br><sub>Escolha o modelo e dê o play</sub></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="docs/secoes/agenda.webp" alt="Formulário Agende seu test drive com os passos ao lado e o mapa do Porsche Zentrum Stuttgart">
+      <p align="center"><b>Agenda Online</b><br><sub>Pedido de test drive enviado pelo WhatsApp</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="docs/secoes/rodape.webp" alt="Rodapé com colunas de navegação, modelos, contato e redes sociais, o nome PORSCHE em destaque e a foto do 911 ao fundo">
+      <p align="center"><b>Rodapé</b><br><sub>Colunas, assinatura PORSCHE e foto ao fundo</sub></p>
+    </td>
+  </tr>
+</table>
 
 ## ✨ Funcionalidades
 
 | Seção | O que você encontra |
 | :-- | :-- |
-| 🏠 **Home** | Imagem de impacto em tela cheia, identidade JSCar e links para as redes sociais |
-| 📖 **Quem Somos** | A história do projeto, galeria que abre as fotos ampliadas e um resumo da história da Porsche |
-| 🎬 **Vídeos** | Seis modelos em ação: 911 Turbo S, Taycan Turbo S, Macan GTS, 718 Boxster, Cayenne Turbo E-Hybrid e Panamera |
-| 📅 **Agenda Online** | Formulário de test drive que monta o pedido e envia pelo WhatsApp, mais o mapa do Porsche Zentrum Stuttgart |
-| 💬 **Contato** | Botão flutuante de WhatsApp e rodapé com navegação, contato e redes sociais |
+| 🏠 **Home** | Porsche 911 em tela cheia, brasão da Porsche, botões para agendar o test drive e ver os vídeos, e ícones coloridos das redes sociais |
+| 📖 **Quem Somos** | A história do projeto, números em destaque (90+ anos, 1964 e 6 modelos) e galeria em mosaico com fotos ampliadas |
+| 🕰️ **História** | Linha do tempo da Porsche, de 1931 até hoje, passando pelo 356, o 911, o 904, o Cayenne, o Macan, o Taycan e o 963, com fotos e créditos |
+| 🎬 **Vídeos** | Seletor com seis modelos (911 Turbo S, Taycan Turbo S, Macan GTS, 718 Boxster, Cayenne Turbo E-Hybrid e Panamera), cada um com nome e descrição |
+| 📅 **Agenda Online** | Formulário de test drive que monta o pedido e envia pelo WhatsApp, passo a passo ao lado e mapa do Porsche Zentrum Stuttgart |
+| 🔻 **Rodapé** | Colunas de navegação, modelos, contato e redes sociais, assinatura PORSCHE e a foto da home ao fundo |
 
 ### Detalhes da experiência
 
 - 📱 **Responsivo:** menu com botão no celular e layout que se ajusta a qualquer tela
-- 🧭 **Navegação:** o menu destaca a seção que está na tela e fica sólido ao rolar
+- 🧭 **Navegação:** o menu fica sólido ao rolar e destaca a seção que está na tela
+- ⬆️ **Voltar ao topo:** botão flutuante que aparece ao rolar, além do link no rodapé
+- 🎞️ **Atalhos para os vídeos:** os modelos do rodapé abrem direto o vídeo escolhido
 - 🖼️ **Galeria:** fotos ampliadas com setas, teclado e legenda
 - ✨ **Animações:** seções surgem ao rolar, respeitando quem prefere menos movimento
+- 📆 **Formulário esperto:** não aceita datas passadas e já deixa a mensagem pronta no WhatsApp
 - ⚡ **Leve:** imagens em WebP e vídeos que só carregam quando você aperta o play
 - ♿ **Acessível:** textos alternativos nas fotos, foco visível e rótulos nos botões
 
 ## 🛠️ Tecnologias
 
-- **HTML5** para a estrutura semântica das seções
-- **CSS3** com Grid, Flexbox, `clamp()`, transições e media queries
-- **JavaScript** puro para o menu, a galeria, as animações e o formulário
-- **Google Fonts** (Michroma, Montserrat, Inconsolata e Roboto)
+- **HTML5** semântico, com `<dialog>` para a galeria ampliada
+- **CSS3** com Grid, Flexbox, `clamp()`, gradientes, transições e media queries
+- **JavaScript** puro, com `IntersectionObserver` para as animações e o menu ativo
+- **Google Fonts** (Michroma, Montserrat e Inconsolata)
 - **Google Maps Embed** para o mapa da concessionária
+- **WhatsApp** (link `wa.me`) para receber os pedidos de test drive
 - **GitHub Pages** para a hospedagem
 
 ## 🚀 Como rodar localmente
@@ -84,16 +120,20 @@ JSCar/
 ├── style.css    # Estilos, animações e responsividade
 ├── script.js    # Menu, galeria, animações e envio do formulário
 ├── assets/      # Imagens (WebP), ícones e vídeos dos modelos
-└── docs/        # Imagens usadas neste README
+└── docs/        # Capa e prints das seções usados neste README
 ```
 
 ## 🗺️ Próximos passos
 
 - [x] Versão para celular (menu, formulário e mapa)
 - [x] Formulário de test drive enviando pelo WhatsApp
-- [x] Ícones de redes sociais e WhatsApp como links
+- [x] Ícones coloridos de redes sociais e WhatsApp como links
 - [x] Imagens em WebP e vídeos otimizados
 - [x] Galeria com fotos ampliadas e animações ao rolar
+- [x] Quem Somos e Vídeos com visual novo, números em destaque e seletor de modelos
+- [x] Linha do tempo da História com fotos e créditos
+- [x] Rodapé novo com colunas, assinatura PORSCHE e foto ao fundo
+- [x] Botão de voltar ao topo e menu que destaca a seção na tela
 - [ ] Criar a área de login
 - [ ] Receber os agendamentos também por e-mail
 
@@ -136,6 +176,6 @@ As fotos da linha do tempo da História vêm do [Wikimedia Commons](https://comm
 
 <br>
 
-<sub>© 2025 <b>JSCar</b> · Feito com 🖤 por Jeferson Santana</sub>
+<sub>© 2026 <b>JSCar</b> · Feito com 🖤 por Jeferson Santana</sub>
 
 </div>
