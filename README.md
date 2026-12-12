@@ -1,6 +1,6 @@
 <div align="center">
 
-# <img src="assets/brasao-porsche.webp" alt="Brasão da Porsche" height="56" align="center"> JSCar · Porsche Experience
+# <img src="assets/brasao-porsche.webp" alt="Brasão da Porsche" height="34" align="center"> JSCar · Porsche Experience <img src="assets/brasao-porsche.webp" alt="" height="34" align="center">
 
 **Uma vitrine digital para quem é apaixonado pelos carros da Porsche.**
 
@@ -13,10 +13,10 @@
 <br>
 
 <a href="https://jefsantana.github.io/JSCar/">
-  <img src="docs/preview.jpg" alt="Página inicial do JSCar com um Porsche 911 cinza ao fundo, o nome JSCar e o brasão da Porsche" width="100%">
+  <img src="docs/preview.webp" alt="Página inicial do JSCar com um Porsche 911 cinza ao fundo, o nome JSCar e o brasão da Porsche" width="100%">
 </a>
 
-<sub>🔗 <b><a href="https://jefsantana.github.io/JSCar/">Acesse o site ao vivo</a></b></sub>
+[![Acesse o site ao vivo](https://img.shields.io/badge/Acesse%20o%20site%20ao%20vivo-b32222?style=for-the-badge)](https://jefsantana.github.io/JSCar/)
 
 </div>
 
@@ -29,7 +29,7 @@ O **JSCar**, criado por **Jeferson Santana**, reúne informações, vídeos e cu
 O projeto foi desenvolvido com **HTML**, **CSS** e **JavaScript puros**, sem frameworks, para praticar os conhecimentos dos estudos no **DevClub**, buscando traduzir para a web a elegância e o desempenho que marcam a Porsche.
 
 <div align="center">
-  <img src="docs/telas.jpg" alt="Três telas do JSCar: a seção Sobre com galeria de fotos, a seção de vídeos dos modelos e o formulário de agendamento de test drive" width="100%">
+  <img src="docs/telas.webp" alt="Três telas do JSCar: a seção Sobre com galeria de fotos, a seção de vídeos dos modelos e o formulário de agendamento de test drive" width="100%">
 </div>
 
 ## ✨ Funcionalidades
