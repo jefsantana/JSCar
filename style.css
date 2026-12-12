@@ -376,7 +376,8 @@ main {
 }
 
 .Sobre .rotulo,
-.section-video .rotulo {
+.section-video .rotulo,
+.footer .rotulo {
     display: inline-flex;
     align-items: center;
     gap: 12px;
@@ -1010,9 +1011,101 @@ main {
     background: linear-gradient(90deg, transparent, #b32222 25%, #e04848 50%, #b32222 75%, transparent);
 }
 
+.footer {
+    overflow: hidden;
+}
+
+/* Chamada final: um cartão com a foto do 911 ao fundo */
+.footer-chamada {
+    position: relative;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 28px 40px;
+    max-width: 1200px;
+    margin: clamp(48px, 6vw, 80px) auto 0;
+    padding: clamp(28px, 4vw, 48px) clamp(24px, 4vw, 56px);
+    width: calc(100% - 2 * clamp(20px, 4vw, 40px));
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 24px;
+    background:
+        linear-gradient(100deg, rgba(10, 10, 10, 0.96) 0%, rgba(10, 10, 10, 0.85) 45%, rgba(120, 20, 20, 0.55) 100%),
+        url("./assets/hero-911.webp") center 60% / cover no-repeat;
+    box-shadow: 0 30px 60px rgba(0, 0, 0, 0.45);
+}
+
+.footer-chamada-texto {
+    max-width: 560px;
+}
+
+.footer-chamada-texto > p:last-child {
+    font-size: 15px;
+    line-height: 1.7;
+    color: rgb(190, 190, 190);
+}
+
+.footer-chamada-titulo {
+    margin-bottom: 10px;
+    font-family: 'Michroma', sans-serif;
+    font-size: clamp(22px, 2.6vw, 32px);
+    line-height: 1.3;
+    color: #fff;
+}
+
+.footer-chamada-botoes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+/* Assinatura gigante em contorno, como marca d'água */
+.footer-assinatura {
+    margin: 0 auto -0.18em;
+    padding: 0 clamp(12px, 3vw, 40px);
+    max-width: 1300px;
+    font-family: 'Michroma', sans-serif;
+    font-size: clamp(64px, 17vw, 240px);
+    line-height: 1;
+    letter-spacing: 0.04em;
+    text-align: center;
+    color: transparent;
+    -webkit-text-stroke: 1px rgba(255, 255, 255, 0.14);
+    background: linear-gradient(180deg, rgba(179, 34, 34, 0.22) 0%, rgba(179, 34, 34, 0) 75%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    user-select: none;
+    pointer-events: none;
+}
+
+.footer-topo {
+    color: #fff;
+    text-decoration: none;
+    font-size: 12px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    transition: color 0.25s;
+}
+
+.footer-topo span {
+    display: inline-block;
+    margin-left: 4px;
+    transition: transform 0.25s;
+}
+
+.footer-topo:hover,
+.footer-topo:focus-visible {
+    color: #e04848;
+}
+
+.footer-topo:hover span,
+.footer-topo:focus-visible span {
+    transform: translateY(-3px);
+}
+
 .footer-conteudo {
     display: grid;
-    grid-template-columns: 1.5fr 1fr 1.1fr 1.4fr;
+    grid-template-columns: 1.4fr 0.9fr 1fr 1.1fr 1.3fr;
     gap: clamp(28px, 4vw, 64px);
     max-width: 1200px;
     margin: 0 auto;
@@ -1139,6 +1232,16 @@ main {
     color: rgb(105, 105, 105);
 }
 
+@media (max-width: 1100px) {
+    .footer-conteudo {
+        grid-template-columns: 1fr 1fr 1fr;
+    }
+
+    .footer-marca {
+        grid-column: 1 / -1;
+    }
+}
+
 @media (max-width: 900px) {
     .footer-conteudo {
         grid-template-columns: 1fr 1fr;
@@ -1150,10 +1253,32 @@ main {
 }
 
 @media (max-width: 600px) {
+    .footer-chamada {
+        flex-direction: column;
+        align-items: stretch;
+        text-align: center;
+    }
+
+    .footer-chamada .rotulo {
+        justify-content: center;
+    }
+
+    .footer-chamada-botoes {
+        flex-direction: column;
+    }
+
+    .footer-chamada-botoes .botao {
+        text-align: center;
+    }
+
     .footer-conteudo {
-        grid-template-columns: 1fr;
+        grid-template-columns: 1fr 1fr;
         text-align: center;
         padding-bottom: 28px;
+    }
+
+    .footer-conteudo > .footer-coluna:nth-child(n+4) {
+        grid-column: 1 / -1;
     }
 
     .footer-texto {
