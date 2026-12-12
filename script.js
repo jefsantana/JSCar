@@ -193,3 +193,14 @@ lightbox.addEventListener('keydown', (evento) => {
 lightbox.addEventListener('click', (evento) => {
     if (evento.target === lightbox) lightbox.close();
 });
+
+// ---------- Modelos do rodapé abrem o vídeo escolhido ----------
+document.querySelectorAll('.footer [data-modelo]').forEach((link) => {
+    link.addEventListener('click', (evento) => {
+        const opcao = opcoesVideo[Number(link.dataset.modelo)];
+        if (!opcao) return;
+        evento.preventDefault();
+        document.getElementById('Videos').scrollIntoView();
+        opcao.click();
+    });
+});
