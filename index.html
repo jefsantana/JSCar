@@ -35,8 +35,7 @@
                 <li><a href="#home">HOME</a></li>
                 <li><a href="#QuemSomos">QUEM SOMOS</a></li>
                 <li><a href="#Videos">VÍDEOS</a></li>
-                <li><a href="#AgendaOnline">AGENDA ONLINE</a></li>
-                <li class="login"><a href="#login" title="Área de login em breve">LOGIN</a></li>
+                <li class="nav-cta"><a href="#AgendaOnline">AGENDAR TEST DRIVE</a></li>
             </ul>
         </nav>
     </header>
@@ -44,10 +43,17 @@
     <main class="main" id="home">
         <div class="main-content">
             <img class="car-image" src="./assets/hero-911.webp" alt="" fetchpriority="high">
-            <h1 class="logo-JSCar">JSCar</h1>
-            <img src="./assets/brasao-porsche.webp" alt="Brasão da Porsche" class="logo-porsche" width="600"
-                height="774">
-            <p class="slogan">SUA PLATAFORMA DE CARROS DA PORSCHE ONLINE</p>
+            <div class="hero-texto">
+                <img src="./assets/brasao-porsche.webp" alt="Brasão da Porsche" class="logo-porsche" width="600"
+                    height="774">
+                <p class="hero-rotulo">Porsche Experience</p>
+                <h1 class="logo-JSCar">JSCar</h1>
+                <p class="slogan">SUA PLATAFORMA DE CARROS DA PORSCHE ONLINE</p>
+                <div class="hero-botoes">
+                    <a class="botao botao-principal" href="#AgendaOnline">Agendar test drive</a>
+                    <a class="botao botao-contorno" href="#Videos">Ver vídeos</a>
+                </div>
+            </div>
         </div>
         <div class="icones">
             <a href="https://www.instagram.com/porsche" target="_blank" rel="noopener" aria-label="Instagram da Porsche">
@@ -231,69 +237,80 @@
 
     <section class="services" id="AgendaOnline" data-revelar>
         <div class="services-content">
-            <h2>Agendamento Online</h2>
-            <p>Agende um test drive, participe de eventos exclusivos e fique por dentro dos próximos lançamentos da
-                Porsche.
-            </p>
-        </div>
-        <div class="agendamento-formulario">
-            <h3>Agendamento de Test Drive</h3>
-            <form id="agendamento-form">
-                <div class="form-row">
-                    <div class="form-group">
-                        <label for="carro">Selecione o tipo de carro:</label>
-                        <select id="carro" name="carro" required>
-                            <option value="">--Selecione--</option>
-                            <option value="Porsche 911">Porsche 911</option>
-                            <option value="Porsche Cayenne">Porsche Cayenne</option>
-                            <option value="Porsche Macan">Porsche Macan</option>
-                            <option value="Porsche Taycan">Porsche Taycan</option>
-                            <option value="Porsche Panamera">Porsche Panamera</option>
-                        </select>
-                    </div>
-
-                    <div class="form-group">
-                        <label for="data">Data:</label>
-                        <input type="date" id="data" name="data" required>
-                    </div>
-
-                    <div class="form-group">
-                        <label for="horario">Horário:</label>
-                        <input type="time" id="horario" name="horario" required>
-                    </div>
-                </div>
-
-                <div class="form-row">
-                    <div class="form-group">
-                        <label for="nome">Nome:</label>
-                        <input type="text" id="nome" name="nome" autocomplete="given-name" required>
-                    </div>
-
-                    <div class="form-group">
-                        <label for="sobrenome">Sobrenome:</label>
-                        <input type="text" id="sobrenome" name="sobrenome" autocomplete="family-name" required>
-                    </div>
-
-                    <div class="form-group">
-                        <label for="email">Email:</label>
-                        <input type="email" id="email" name="email" autocomplete="email" required>
-                    </div>
-                </div>
-
-                <div class="form-group full-width">
-                    <label for="mensagem">Mensagem:</label>
-                    <textarea id="mensagem" name="mensagem" rows="4" required></textarea>
-                </div>
-
-                <button type="submit">ENVIAR PELO WHATSAPP</button>
-                <p class="form-aviso" id="form-aviso" role="status" aria-live="polite"></p>
-            </form>
+            <p class="rotulo">Agenda online</p>
+            <h2>Agende seu test drive</h2>
+            <p>Escolha o modelo, a data e o horário, e o pedido segue pelo WhatsApp. Aproveite para ficar por dentro
+                de eventos exclusivos e dos próximos lançamentos da Porsche.</p>
         </div>
 
-        <div class="maps">
-            <iframe title="Mapa do Porsche Zentrum Stuttgart"
+        <div class="agenda-grade">
+            <div class="agendamento-formulario">
+                <h3>Seu pedido</h3>
+                <form id="agendamento-form">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="carro">Modelo</label>
+                            <select id="carro" name="carro" required>
+                                <option value="">Escolha o modelo</option>
+                                <option value="Porsche 911">Porsche 911</option>
+                                <option value="Porsche Cayenne">Porsche Cayenne</option>
+                                <option value="Porsche Macan">Porsche Macan</option>
+                                <option value="Porsche 718 Boxster">Porsche 718 Boxster</option>
+                                <option value="Porsche Taycan">Porsche Taycan</option>
+                                <option value="Porsche Panamera">Porsche Panamera</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="data">Data</label>
+                            <input type="date" id="data" name="data" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="horario">Horário</label>
+                            <input type="time" id="horario" name="horario" required>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="nome">Nome</label>
+                            <input type="text" id="nome" name="nome" autocomplete="given-name" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="sobrenome">Sobrenome</label>
+                            <input type="text" id="sobrenome" name="sobrenome" autocomplete="family-name" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">E-mail</label>
+                            <input type="email" id="email" name="email" autocomplete="email" required>
+                        </div>
+                    </div>
+
+                    <div class="form-group full-width">
+                        <label for="mensagem">Mensagem</label>
+                        <textarea id="mensagem" name="mensagem" rows="4" required></textarea>
+                    </div>
+
+                    <button type="submit">Enviar pelo WhatsApp</button>
+                    <p class="form-aviso" id="form-aviso" role="status" aria-live="polite"></p>
+                </form>
+            </div>
+
+            <aside class="agenda-lado">
+                <ol class="agenda-passos">
+                    <li><span>01</span><div><strong>Escolha o modelo</strong><p>911, Taycan, Macan, 718 Boxster, Cayenne ou Panamera.</p></div></li>
+                    <li><span>02</span><div><strong>Defina data e horário</strong><p>Só aparecem datas de hoje em diante.</p></div></li>
+                    <li><span>03</span><div><strong>Envie pelo WhatsApp</strong><p>O pedido já vai escrito, é só tocar em enviar.</p></div></li>
+                </ol>
+                <div class="maps">
+                <iframe title="Mapa do Porsche Zentrum Stuttgart"
                 src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d168159.1623151098!2d8.876157294531248!3d48.8107705!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4799da80f9e76845%3A0x187a543ed0b6bbea!2sPorsche%20Zentrum%20Stuttgart!5e0!3m2!1spt-BR!2sbr!4v1761503812069!5m2!1spt-BR!2sbr"
                 allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </aside>
         </div>
     </section>
 
