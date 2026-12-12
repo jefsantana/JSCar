@@ -453,7 +453,7 @@ main {
     color: rgb(150, 150, 150);
 }
 
-/* Galeria em mosaico: 12 espaços sem buracos */
+/* Galeria em mosaico: 16 espaços sem buracos */
 .galeria {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
@@ -474,7 +474,9 @@ main {
     grid-row: span 2;
 }
 
-.galeria-item:nth-child(6) {
+.galeria-item:nth-child(6),
+.galeria-item:nth-child(9),
+.galeria-item:nth-child(10) {
     grid-column: span 2;
 }
 
@@ -605,6 +607,30 @@ main {
 
 .marco p {
     max-width: 560px;
+}
+
+.marco-foto {
+    margin-top: 16px;
+    max-width: 440px;
+    overflow: hidden;
+    border-radius: 12px;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    background: #111;
+}
+
+.marco-foto img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 3 / 2;
+    object-fit: cover;
+    filter: saturate(0.9) brightness(0.9);
+    transition: transform 0.7s cubic-bezier(0.2, 0.7, 0.2, 1), filter 0.5s ease;
+}
+
+.marco-foto:hover img {
+    transform: scale(1.05);
+    filter: none;
 }
 
 /* ---------- Vídeos ---------- */
