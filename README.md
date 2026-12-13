@@ -65,6 +65,30 @@ O projeto foi desenvolvido com **HTML**, **CSS** e **JavaScript puros**, sem fra
   </tr>
 </table>
 
+## 🎢 Efeitos ao rolar
+
+Conforme você desce a página, três efeitos dão mais vida ao site:
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <img src="docs/efeitos/capa.webp" alt="Capa no meio da rolagem: o Porsche 911 um pouco mais distante e o nome JSCar subindo e ficando transparente">
+      <p align="center"><b>Capa com profundidade</b><br><sub>O 911 se afasta devagar e o texto sobe e esmaece</sub></p>
+    </td>
+    <td width="33%" valign="top">
+      <img src="docs/efeitos/numeros.webp" alt="Seção Quem Somos com os números no meio da contagem: 28, 610 e 2">
+      <p align="center"><b>Números que contam</b><br><sub>Os números do Quem Somos sobem do zero até 90+, 1964 e 6</sub></p>
+    </td>
+    <td width="33%" valign="top">
+      <img src="docs/efeitos/linha-do-tempo.webp" alt="Linha do tempo da História com a linha vermelha preenchida até perto do marco de 1964">
+      <p align="center"><b>Linha do tempo viva</b><br><sub>A linha ganha cor e cada ano acende quando você chega nele</sub></p>
+    </td>
+  </tr>
+</table>
+
+> [!NOTE]
+> **Não está vendo os efeitos?** O site respeita a opção de **reduzir movimento** do sistema: com ela ligada, tudo aparece parado, já com os valores finais. Para ver os efeitos, desligue em **Windows:** Configurações > Acessibilidade > Efeitos visuais > Efeitos de animação · **iPhone:** Ajustes > Acessibilidade > Movimento > Reduzir Movimento · **Android:** Configurações > Acessibilidade > Remover animações.
+
 ## ✨ Funcionalidades
 
 | Seção | O que você encontra |
@@ -83,7 +107,7 @@ O projeto foi desenvolvido com **HTML**, **CSS** e **JavaScript puros**, sem fra
 - ⬆️ **Voltar ao topo:** botão flutuante que aparece ao rolar, além do link no rodapé
 - 🎞️ **Atalhos para os vídeos:** os modelos do rodapé abrem direto o vídeo escolhido
 - 🖼️ **Galeria:** fotos ampliadas com setas, teclado e legenda
-- ✨ **Animações:** seções surgem ao rolar, a capa ganha profundidade (o 911 se afasta e o texto sobe), os números do Quem Somos contam até o valor e a linha da História se preenche conforme você desce, tudo respeitando quem prefere menos movimento
+- ✨ **Animações:** seções surgem ao rolar, além dos [três efeitos de rolagem](#-efeitos-ao-rolar) da capa, dos números e da linha do tempo, tudo respeitando quem prefere menos movimento
 - 📆 **Formulário esperto:** não aceita datas passadas e já deixa a mensagem pronta no WhatsApp
 - ⚡ **Leve:** imagens em WebP e vídeos que só carregam quando você aperta o play
 - ♿ **Acessível:** textos alternativos nas fotos, foco visível e rótulos nos botões
@@ -91,8 +115,8 @@ O projeto foi desenvolvido com **HTML**, **CSS** e **JavaScript puros**, sem fra
 ## 🛠️ Tecnologias
 
 - **HTML5** semântico, com `<dialog>` para a galeria ampliada
-- **CSS3** com Grid, Flexbox, `clamp()`, gradientes, transições e media queries
-- **JavaScript** puro, com `IntersectionObserver` para as animações e o menu ativo
+- **CSS3** com Grid, Flexbox, `clamp()`, variáveis CSS, gradientes, transições e media queries
+- **JavaScript** puro, com `IntersectionObserver` para as animações e o menu ativo, `requestAnimationFrame` para os efeitos de rolagem e `prefers-reduced-motion` para quem prefere menos movimento
 - **Google Fonts** (Michroma, Montserrat e Inconsolata)
 - **Google Maps Embed** para o mapa da concessionária
 - **WhatsApp** (link `wa.me`) para receber os pedidos de test drive
@@ -112,6 +136,9 @@ npx serve .
 
 > Não há etapa de build nem dependências: é só abrir e navegar.
 
+> [!TIP]
+> Ao mudar o `style.css` ou o `script.js`, troque também o número de versão (`?v=...`) nos links do `index.html`. Assim o navegador de quem já visitou o site baixa os arquivos novos em vez de usar a cópia guardada.
+
 ## 📁 Estrutura
 
 ```
@@ -120,7 +147,7 @@ JSCar/
 ├── style.css    # Estilos, animações e responsividade
 ├── script.js    # Menu, galeria, animações e envio do formulário
 ├── assets/      # Imagens (WebP), ícones e vídeos dos modelos
-└── docs/        # Capa e prints das seções usados neste README
+└── docs/        # Capa e prints das seções e dos efeitos usados neste README
 ```
 
 ## 🗺️ Próximos passos
@@ -134,6 +161,7 @@ JSCar/
 - [x] Linha do tempo da História com fotos e créditos
 - [x] Rodapé novo com colunas, assinatura PORSCHE e foto ao fundo
 - [x] Botão de voltar ao topo e menu que destaca a seção na tela
+- [x] Efeitos ao rolar: capa com profundidade, números que contam e linha do tempo que se preenche
 - [ ] Criar a área de login
 - [ ] Receber os agendamentos também por e-mail
 
