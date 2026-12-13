@@ -83,7 +83,7 @@ O projeto foi desenvolvido com **HTML**, **CSS** e **JavaScript puros**, sem fra
 - ⬆️ **Voltar ao topo:** botão flutuante que aparece ao rolar, além do link no rodapé
 - 🎞️ **Atalhos para os vídeos:** os modelos do rodapé abrem direto o vídeo escolhido
 - 🖼️ **Galeria:** fotos ampliadas com setas, teclado e legenda
-- ✨ **Animações:** seções surgem ao rolar, respeitando quem prefere menos movimento
+- ✨ **Animações:** seções surgem ao rolar, a capa ganha profundidade (o 911 se afasta e o texto sobe), os números do Quem Somos contam até o valor e a linha da História se preenche conforme você desce, tudo respeitando quem prefere menos movimento
 - 📆 **Formulário esperto:** não aceita datas passadas e já deixa a mensagem pronta no WhatsApp
 - ⚡ **Leve:** imagens em WebP e vídeos que só carregam quando você aperta o play
 - ♿ **Acessível:** textos alternativos nas fotos, foco visível e rótulos nos botões

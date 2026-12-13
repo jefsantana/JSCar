@@ -204,3 +204,88 @@ document.querySelectorAll('.footer [data-modelo]').forEach((link) => {
         opcao.click();
     });
 });
+
+// ---------- Efeitos ao rolar: capa com profundidade, números e linha do tempo ----------
+// Quem prefere menos movimento vê tudo parado, com os valores finais.
+const menosMovimento = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+if (!menosMovimento) {
+    const capa = document.querySelector('.main-content');
+    const fotoCapa = document.querySelector('.car-image');
+    const textoCapa = document.querySelector('.hero-texto');
+    const linhaTempo = document.querySelector('.linha-tempo');
+    const marcos = linhaTempo ? [...linhaTempo.querySelectorAll('.marco')] : [];
+    let agendado = false;
+
+    function atualizarEfeitos() {
+        agendado = false;
+        const alturaTela = window.innerHeight;
+
+        // 1. Capa: a foto começa um pouco mais perto e se afasta; o texto sobe e some.
+        if (capa && fotoCapa && textoCapa) {
+            const progresso = Math.min(Math.max(window.scrollY / capa.offsetHeight, 0), 1);
+            fotoCapa.style.transform = `scale(${1.12 - 0.12 * progresso})`;
+            textoCapa.style.transform = `translate3d(0, ${-90 * progresso}px, 0)`;
+            textoCapa.style.opacity = Math.max(1 - progresso * 1.4, 0).toFixed(3);
+        }
+
+        // 3. Linha do tempo: a linha ganha cor até o ponto da tela em que você está lendo.
+        if (linhaTempo) {
+            const caixa = linhaTempo.getBoundingClientRect();
+            const leitura = alturaTela * 0.6;
+            const preenchido = Math.min(Math.max(leitura - caixa.top, 0), caixa.height);
+            linhaTempo.style.setProperty('--progresso-linha', caixa.height ? (preenchido / caixa.height).toFixed(4) : '0');
+            marcos.forEach((marco) => {
+                marco.classList.toggle('alcancado', marco.getBoundingClientRect().top + 14 <= leitura);
+            });
+        }
+    }
+
+    function agendarEfeitos() {
+        if (agendado) return;
+        agendado = true;
+        requestAnimationFrame(atualizarEfeitos);
+    }
+
+    document.documentElement.classList.add('efeitos-rolagem');
+    window.addEventListener('scroll', agendarEfeitos, { passive: true });
+    window.addEventListener('resize', agendarEfeitos);
+    atualizarEfeitos();
+
+    // 2. Números do "Quem somos" contam de zero até o valor quando aparecem.
+    const numeros = [...document.querySelectorAll('.sobre-numeros strong')]
+        .map((elemento) => {
+            const [, valor, sufixo] = elemento.textContent.trim().match(/^(\d+)(.*)$/) || [];
+            return valor ? { elemento, valor: Number(valor), sufixo } : null;
+        })
+        .filter(Boolean);
+
+    function contar({ elemento, valor, sufixo }) {
+        const duracao = 1600;
+        const inicio = performance.now();
+        function passo(agora) {
+            const t = Math.min((agora - inicio) / duracao, 1);
+            const suave = 1 - Math.pow(1 - t, 3);
+            elemento.textContent = `${Math.round(valor * suave)}${t === 1 ? sufixo : ''}`;
+            if (t < 1) requestAnimationFrame(passo);
+        }
+        requestAnimationFrame(passo);
+    }
+
+    const observadorNumeros = new IntersectionObserver((entradas, observador) => {
+        entradas.forEach((entrada) => {
+            if (!entrada.isIntersecting) return;
+            observador.unobserve(entrada.target);
+            numeros.filter((n) => entrada.target.contains(n.elemento)).forEach(contar);
+        });
+    }, { threshold: 0.6 });
+
+    const listaNumeros = document.querySelector('.sobre-numeros');
+    if (listaNumeros && numeros.length) {
+        numeros.forEach((n) => {
+            n.elemento.setAttribute('aria-label', `${n.valor}${n.sufixo}`);
+            n.elemento.textContent = '0';
+        });
+        observadorNumeros.observe(listaNumeros);
+    }
+}
