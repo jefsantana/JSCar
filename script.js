@@ -264,7 +264,7 @@ if (!menosMovimento) {
         const duracao = 1600;
         const inicio = performance.now();
         function passo(agora) {
-            const t = Math.min((agora - inicio) / duracao, 1);
+            const t = Math.min(Math.max((agora - inicio) / duracao, 0), 1);
             const suave = 1 - Math.pow(1 - t, 3);
             elemento.textContent = `${Math.round(valor * suave)}${t === 1 ? sufixo : ''}`;
             if (t < 1) requestAnimationFrame(passo);
